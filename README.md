@@ -1,4 +1,4 @@
-# KSU Hub site
+# UniHub site
 
 The app's home page (`index.html`) and privacy policy (`privacy.html`), in English and Arabic. Published with GitHub Pages at `https://w41d0.github.io/` for Google's OAuth consent screen.
 
